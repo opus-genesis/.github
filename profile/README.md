@@ -10,13 +10,13 @@ We are building three projects around that idea. Solana is our first computation
 
 | Project | Question | First test |
 | --- | --- | --- |
-| **Opus Organism** | How does an organisation remember what it promised? | A successor recovers unfinished work, its evidence and who may decide what happens next. |
-| **[Opus Client](https://github.com/veryvanya/rattle-svm)** | How do we know what a machine does? | Replay a Solana program under different compute budgets and explain exactly where its outcome changes. |
-| **Opus Universe** | What can we construct from what we know? | Let a human and an agent explore the same execution, change one condition and inspect the consequences. |
+| **[Opus Organism](https://github.com/opus-genesis/opus-organism)** | How does an organisation remember what it promised? | A successor recovers unfinished work, its evidence and who may decide what happens next. |
+| **[Opus Client](https://github.com/opus-genesis/opus-client)** | How do we know what a machine does? | Replay a Solana program under different compute budgets and explain exactly where its outcome changes. |
+| **[Opus Universe](https://github.com/opus-genesis/opus-universe)** | What can we construct from what we know? | Let a human and an agent explore the same execution, change one condition and inspect the consequences. |
 
 ## One byte, three questions
 
-In [The Cost of One Instruction](https://github.com/veryvanya/rattle-svm/blob/8dd7c768d755b3da55631f76e263834dd525bca8/cases/one-instruction/README.md), a four-instruction program sets a register, stores its value, loads it back and tries to exit. Under the proposed model, three compute units leave the value in place but no budget to exit. Four should suffice. All 120 state bytes should agree. One additional byte records whether the machine succeeded.
+In [The Cost of One Instruction](https://github.com/opus-genesis/opus-client/blob/32f3d780ad69e4b961cd1ff8f62dcacbb378d5c1/cases/one-instruction/README.md), a four-instruction program sets a register, stores its value, loads it back and tries to exit. Under the proposed model, three compute units leave the value in place but no budget to exit. Four should suffice. All 120 state bytes should agree. One additional byte records whether the machine succeeded.
 
 These are predictions awaiting independent execution and review.
 
@@ -28,4 +28,4 @@ A checked theorem, a reproducible experiment, a counterexample or a working desi
 
 Our long-term ambitions include an independently implemented Solana validator and an environment where people and agents can design, simulate and assemble systems whose guarantees remain open to inspection as they grow.
 
-[Explore the execution research](https://github.com/veryvanya/rattle-svm) · [Review the proposed engineering programme](https://github.com/veryvanya/rattle-svm/pull/6)
+[Explore the execution research](https://github.com/opus-genesis/opus-client) · [Review the proposed engineering programme](https://github.com/opus-genesis/opus-client/pull/6)
